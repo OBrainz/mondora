@@ -1,0 +1,1117 @@
+<!DOCTYPE html><html lang="en" data-astro-transition-scope="astro-smooz4hq-1"> <head><script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="89edad7e-6fc5-41b7-91a2-04a65c8d6afa" data-blockingmode="auto" type="text/javascript"></script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="sitemap" href="/sitemap-index.xml"><meta name="generator" content="Astro v5.2.6"><meta name="description" content="Monad network product documentation, implementation guidance, and ecosystem resources."><meta property="og:description" content="Monad network product documentation, implementation guidance, and ecosystem resources."><meta name="keywords" content="Monad, documentation, developer guide, integration"><meta property="og:title" content="Mondora Documentation"><meta name="robots" content="index, follow"><link rel="icon" href="/assets/monadlogo.png" type="image/png"><link rel="shortcut icon" href="/assets/monadlogo.png" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/monadlogo.png"><meta name="theme-color" content="#2d628c"><title>Mondora Documentation</title><script data-cookieconsent="ignore">
+	window.dataLayer = window.dataLayer || []
+	function gtag() {
+		// eslint-disable-next-line prefer-rest-params
+		dataLayer.push(arguments)
+	}
+	gtag('consent', 'default', {
+		ad_personalization: 'denied',
+		ad_storage: 'denied',
+		ad_user_data: 'denied',
+		analytics_storage: 'denied',
+		functionality_storage: 'denied',
+		personalization_storage: 'denied',
+		security_storage: 'granted',
+		wait_for_update: 500
+	})
+	gtag('set', 'ads_data_redaction', true)
+	gtag('set', 'url_passthrough', false)
+</script> <script>
+	;(function (w, d, s, l, i) {
+		w[l] = w[l] || []
+		w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
+		const f = d.getElementsByTagName(s)[0],
+			j = d.createElement(s),
+			dl = l != 'dataLayer' ? '&l=' + l : ''
+		j.async = true
+		j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+		f.parentNode.insertBefore(j, f)
+	})(window, document, 'script', 'dataLayer', 'GTM-5F3SQM6J')
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="swap"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.WONxKOw9.js"></script><link rel="stylesheet" href="/_astro/_slug_.B97dlsMJ.css"><style>[data-astro-transition-scope="astro-smooz4hq-1"] { view-transition-name: none; }@layer astro { ::view-transition-old(none) { animation: none; opacity: 0; mix-blend-mode: normal; }::view-transition-new(none) { animation: none; mix-blend-mode: normal; }::view-transition-group(none) { animation: none } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-smooz4hq-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-smooz4hq-1"] { animation: none; mix-blend-mode: normal; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-smooz4hq-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-smooz4hq-1"] { animation: none; mix-blend-mode: normal; }</style></head> <body> <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5F3SQM6J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> <div data-astro-transition-persist="cursor" class="cursor" data-component="Cursor" data-astro-cid-x6vourwi> <div class="inner" data-astro-cid-x6vourwi> <div class="circle" data-astro-cid-x6vourwi></div> <div class="middle-dot" data-astro-cid-x6vourwi></div> <div class="dots dots-left" data-astro-cid-x6vourwi></div> <div class="dots dots-right" data-astro-cid-x6vourwi></div> </div> </div>          <header data-astro-transition-persist="header" id="header" data-theme="light" data-component="Header" data-astro-cid-4wsjtibl>
+            <div class="grid container-menu" data-astro-cid-4wsjtibl>
+                <nav class="tb:col-start-1 tb:col-end-25 dk:col-start-2 dk:col-end-24 ml:col-start-3 ml:col-end-23 lg:col-start-3 lg:col-end-23" data-astro-cid-4wsjtibl>
+                    <div class="menu-links-w" data-astro-cid-4wsjtibl>
+                        <ul data-astro-cid-4wsjtibl>
+                            <li data-astro-cid-4wsjtibl>
+                                <a href="/" data-astro-cid-4wsjtibl="true" class="nav-link">
+                                    <span data-astro-cid-4wsjtibl>Home</span>
+                                </a>
+                            </li>
+                            <li data-astro-cid-4wsjtibl>
+                                <a href="/#featured" data-astro-cid-4wsjtibl="true" class="nav-link" data-scroll-target="featured">
+                                    <span data-astro-cid-4wsjtibl>Featured</span>
+                                </a>
+                            </li>
+                            <li data-astro-cid-4wsjtibl>
+                                <a href="/#explore" data-astro-cid-4wsjtibl="true" class="nav-link" data-scroll-target="explore">
+                                    <span data-astro-cid-4wsjtibl>Explore</span>
+                                </a>
+                            </li>
+                            <li data-astro-cid-4wsjtibl>
+                                <a href="/documentation" data-astro-cid-4wsjtibl="true" class="nav-link active">
+                                    <span data-astro-cid-4wsjtibl>Documentation</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="navbar" data-astro-cid-4wsjtibl></div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <div id="canvas-wrapper" data-astro-transition-persist="webgl" aria-hidden="true"> <canvas></canvas> </div>  <script type="module" src="/_astro/WebGL.astro_astro_type_script_index_0_lang.kYtEKlKk.js"></script> <div data-astro-transition-persist="sound" class="buttons-container" data-theme="dark" data-component="Sound" data-astro-cid-epuvuop6> <div class="buttons-wrapper grid" data-astro-cid-epuvuop6> <div class="buttons-inner dk:col-start-2 dk:col-end-24 ml:col-start-3 ml:col-end-23 lg:col-start-3 lg:col-end-23" data-astro-cid-epuvuop6> <button id="scroll-top" class="scroll-top" data-astro-cid-epuvuop6> <svg data-astro-cid-epuvuop6="true" xmlns="http://www.w3.org/2000/svg" width="10" height="12" fill="none" viewBox="0 0 10 12" focusable="false" aria-hidden="true"><path fill="#2D628C" fill-rule="evenodd" d="M.87 3.982 4.464.386a.757.757 0 0 1 1.07 0L9.13 3.982a.757.757 0 1 1-1.07 1.07L5.757 2.748v8.331a.757.757 0 1 1-1.514 0V2.748L1.94 5.052a.757.757 0 1 1-1.07-1.07" clip-rule="evenodd" style="fill:#2d628c;fill:color(display-p3 .1765 .3843 .549);fill-opacity:1"/></svg> </button> <button class="sound" data-astro-cid-epuvuop6> <canvas id="sound-canvas" width="24" height="24" data-astro-cid-epuvuop6></canvas> </button> </div> </div> </div>   <div class="hero-transition" data-astro-transition-persist="transition-hero" data-cursor="draggable" data-cursor-down="dragging" data-astro-cid-3rse3tms> <div class="inner" data-astro-cid-3rse3tms> <div class="title" data-astro-cid-3rse3tms> <p data-astro-cid-3rse3tms>Home</p> <div class="spinner" data-astro-cid-3rse3tms> <svg class="spinner-inner" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" data-astro-cid-3rse3tms> <g stroke-width="8" data-astro-cid-3rse3tms> <path stroke="url(#spinner-secondHalf)" d="M 4 100 A 96 96 0 0 1 196 100" data-astro-cid-3rse3tms></path> <path stroke="url(#spinner-firstHalf)" d="M 196 100 A 96 96 0 0 1 4 100" data-astro-cid-3rse3tms></path> </g> </svg> </div> </div><div class="title" data-astro-cid-3rse3tms> <p data-astro-cid-3rse3tms>Documentation</p> <div class="spinner" data-astro-cid-3rse3tms> <svg class="spinner-inner" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" data-astro-cid-3rse3tms> <g stroke-width="8" data-astro-cid-3rse3tms> <path stroke="url(#spinner-secondHalf)" d="M 4 100 A 96 96 0 0 1 196 100" data-astro-cid-3rse3tms></path> <path stroke="url(#spinner-firstHalf)" d="M 196 100 A 96 96 0 0 1 4 100" data-astro-cid-3rse3tms></path> </g> </svg> </div> </div> </div> <svg class="spinner-defs" xmlns="http://www.w3.org/2000/svg" color="#2d628c" data-astro-cid-3rse3tms> <defs data-astro-cid-3rse3tms> <linearGradient id="spinner-secondHalf" data-astro-cid-3rse3tms> <stop offset="0%" stop-opacity="0" stop-color="currentColor" data-astro-cid-3rse3tms></stop> <stop offset="100%" stop-opacity="0.5" stop-color="currentColor" data-astro-cid-3rse3tms></stop> </linearGradient> <linearGradient id="spinner-firstHalf" data-astro-cid-3rse3tms> <stop offset="0%" stop-opacity="1" stop-color="currentColor" data-astro-cid-3rse3tms></stop> <stop offset="100%" stop-opacity="0.5" stop-color="currentColor" data-astro-cid-3rse3tms></stop> </linearGradient> </defs> </svg> </div>  <main class="astro-q53qi7p3" data-scene="Homepage" data-astro-cid-q53qi7p3> <section class="hero" data-chapter="Hero" data-chapter-first="true" data-theme="light" data-animation="Hero" data-astro-cid-226k2nfd> <div class="hero-inner" data-astro-cid-226k2nfd> <div class="hero-brand" data-astro-cid-226k2nfd> <img class="hero-logo hero-logo-mb" data-astro-cid-226k2nfd="true" src="/assets/monadlogo.png" alt="Monad logo" loading="lazy"> <img class="hero-logo hero-logo-dk" data-astro-cid-226k2nfd="true" src="/assets/monadlogo.png" alt="Monad logo" loading="lazy"> <span class="hero-divider" aria-hidden="true"></span> <span class="hero-wordmark" data-astro-cid-226k2nfd>MONDORA</span> </div> <div class="scroll-to-cta" data-astro-cid-226k2nfd> <div class="scroll-to-cta-inner" data-astro-cid-226k2nfd> <div class="scroll-to-cta-content-mb" data-astro-cid-226k2nfd> <svg class="scroll-to-cta-icon" data-astro-cid-226k2nfd="true" xmlns="http://www.w3.org/2000/svg" width="10" height="15" fill="none" viewBox="0 0 10 15" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5.65 1a.65.65 0 1 0-1.3 0zM4.54 14.46a.65.65 0 0 0 .92 0l4.136-4.137a.65.65 0 1 0-.919-.92L5 13.082 1.323 9.404a.65.65 0 0 0-.92.919zM4.35 1v13h1.3V1z"/></svg> <span class="fs-cta-s" data-astro-cid-226k2nfd>Swipe down</span> </div>  </div> </div> </div> </section> <style>
+	.cursor {
+		display: none !important;
+	}
+
+	.sound,
+	button.sound,
+	#sound-canvas {
+		display: none !important;
+	}
+
+	.scroll-to-cta {
+		opacity: 0;
+	}
+
+	.hero-logo {
+		display: block;
+		width: auto;
+		height: auto;
+		max-height: 82px;
+		opacity: 1 !important;
+	}
+
+	.hero-logo + .hero-logo {
+		display: none;
+	}
+
+	.hero-brand {
+		display: flex;
+		align-items: center;
+		gap: 1.25rem;
+		width: 100%;
+		max-width: 520px;
+		margin-left: auto;
+		margin-right: clamp(1.5rem, 6vw, 8rem);
+		padding-left: clamp(3rem, 12vw, 16rem);
+		justify-content: flex-start;
+	}
+
+	.hero-divider {
+		width: 2px;
+		height: clamp(42px, 7vw, 70px);
+		background: rgba(45, 98, 140, 0.8);
+		display: block;
+		flex-shrink: 0;
+		opacity: 1;
+	}
+
+	.hero-wordmark {
+		font-size: clamp(1.5rem, 4vw, 2.75rem);
+		letter-spacing: 0.45em;
+		color: #6C54F8;
+		-webkit-text-fill-color: #6C54F8;
+		mix-blend-mode: normal;
+		text-transform: uppercase;
+		font-weight: 500;
+		white-space: nowrap;
+	}
+
+	@media (max-width: 768px) {
+		.hero-brand {
+			gap: 1rem;
+			margin: 0 auto;
+			justify-content: center;
+			padding-left: 0;
+		}
+
+		.hero-logo {
+			max-width: clamp(140px, 60vw, 220px);
+			height: auto;
+		}
+
+		.hero-logo + .hero-logo {
+			display: none;
+		}
+
+		.hero-divider {
+			display: block;
+			width: 2px;
+			height: clamp(30px, 6vw, 50px);
+		}
+
+		.hero-wordmark {
+			display: block;
+			font-size: clamp(1rem, 4vw, 1.5rem);
+		}
+	}
+
+	/* Ensure WebGL canvas is visible and positioned correctly */
+	#canvas-wrapper {
+		position: fixed !important;
+		top: 0 !important;
+		left: 0 !important;
+		width: 100% !important;
+		height: 100% !important;
+		z-index: 0 !important;
+		pointer-events: none !important;
+	}
+
+	#canvas-wrapper canvas {
+		display: block !important;
+		width: 100% !important;
+		height: 100% !important;
+	}
+
+	/* Body should be transparent to allow canvas to show */
+	html, body {
+		background-color: transparent !important;
+		min-height: 100vh;
+	}
+
+	/* Main element - transparent so WebGL canvas shows through in hero area */
+	main {
+		background-color: transparent !important;
+		min-height: 200vh;
+		position: relative !important;
+		z-index: 1 !important;
+	}
+
+	/* Hero section should be transparent to show mountain model */
+	section.hero {
+		position: relative;
+		background: transparent !important;
+		z-index: 2 !important;
+		min-height: 100vh;
+	}
+
+	/* Black background overlay that reveals mountain from bottom as you scroll up */
+	section.hero::after {
+		content: '';
+		display: block;
+		width: 100vw;
+		height: 100vh;
+		background: linear-gradient(to bottom, transparent 0%, transparent var(--gradient-start, 100%), #000000 var(--gradient-end, 100%)) !important;
+		position: fixed;
+		top: 0;
+		left: 0;
+		z-index: 1;
+		pointer-events: none;
+		opacity: 1;
+	}
+
+	/* Hide footer and all content after hero section */
+	footer {
+		display: none !important;
+		visibility: hidden !important;
+	}
+
+	/* Hide navbar when scrolling up on documentation page */
+	header#header {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 1000;
+		transition: transform 0.3s ease;
+	}
+
+	header#header.hide-on-scroll-up {
+		transform: translateY(-100%);
+	}
+
+	/* Documentation wrapper - two column layout */
+	.documentation-wrapper {
+		display: flex !important;
+		visibility: visible !important;
+		background-color: #000000 !important;
+		position: relative;
+		z-index: 2;
+		min-height: 100vh;
+		width: 100%;
+		padding: 0 clamp(6vw, 10vw, 12vw) !important;
+	}
+
+	/* Sidebar navigation */
+	.documentation-sidebar {
+		width: 280px;
+		min-width: 280px;
+		background-color: #000000;
+		color: #ffffff;
+		padding: 2rem 0;
+		position: sticky;
+		top: 0;
+		height: 100vh;
+		overflow-y: auto;
+		overflow-x: hidden;
+		z-index: 3;
+		border-right: 1px solid rgba(255, 255, 255, 0.08);
+		font-family: 'Inter', sans-serif;
+	}
+
+	.documentation-sidebar::-webkit-scrollbar {
+		width: 8px;
+	}
+
+	.documentation-sidebar::-webkit-scrollbar-track {
+		background: rgba(255, 255, 255, 0.05);
+	}
+
+	.documentation-sidebar::-webkit-scrollbar-thumb {
+		background: rgba(255, 255, 255, 0.3);
+		border-radius: 4px;
+	}
+
+	.documentation-sidebar::-webkit-scrollbar-thumb:hover {
+		background: rgba(255, 255, 255, 0.5);
+	}
+
+	.sidebar-nav {
+		padding: 0 1.5rem;
+	}
+
+	.sidebar-nav-item {
+		margin-bottom: 1.5rem;
+	}
+
+	.sidebar-nav-item a {
+		display: block;
+		color: #ffffff;
+		text-decoration: none;
+		font-size: 0.95rem;
+		font-weight: 600;
+		padding: 1.5rem 0.75rem;
+		border-radius: 4px;
+		transition: all 0.2s ease;
+		line-height: 1.5;
+	}
+
+	.sidebar-nav-item a:hover {
+		color: #ffffff;
+		background-color: rgba(255, 255, 255, 0.05);
+	}
+
+	.sidebar-nav-item a.active {
+		color: #ffffff;
+		background-color: #1e3a5f;
+		font-weight: 500;
+	}
+
+	/* Nested headings under sections */
+	.sidebar-nav-subitem {
+		margin-bottom: 0.5rem;
+		margin-left: 1.5rem;
+	}
+
+	.sidebar-nav-subitem a {
+		display: block;
+		color: rgba(255, 255, 255, 0.6);
+		text-decoration: none;
+		font-size: 0.85rem;
+		padding: 0.5rem 0.75rem;
+		border-radius: 4px;
+		transition: all 0.2s ease;
+		line-height: 1.5;
+	}
+
+	.sidebar-nav-subitem a:hover {
+		color: rgba(255, 255, 255, 0.8);
+		background-color: rgba(255, 255, 255, 0.03);
+	}
+
+	.sidebar-nav-subitem a.active {
+		color: rgba(255, 255, 255, 0.9);
+		background-color: rgba(30, 58, 95, 0.5);
+		font-weight: 500;
+	}
+
+	.sidebar-section-title {
+		font-size: 0.85rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		color: #ffffff;
+		margin-top: 2rem;
+		margin-bottom: 0.75rem;
+		padding: 0 1.5rem;
+	}
+
+	.sidebar-section-title:first-child {
+		margin-top: 0;
+	}
+
+	/* Main content area - black background matching page */
+	.documentation-content {
+		display: block !important;
+		visibility: visible !important;
+		background-color: transparent !important;
+		color: #ffffff !important;
+		padding: 2rem 2rem clamp(3rem, 6vw, 6rem) 2rem !important;
+		position: relative;
+		z-index: 2;
+		flex: 1;
+		max-width: calc(100% - 280px);
+		overflow-y: visible;
+		min-height: 100vh;
+		text-align: left;
+		font-family: 'Inter', sans-serif;
+	}
+
+	.documentation-content .section {
+		max-width: none;
+		margin: 0;
+		width: 100%;
+		text-align: left;
+	}
+
+	.documentation-content h1 {
+		font-size: 2.5rem;
+		font-weight: 700;
+		margin-bottom: 2rem;
+		margin-top: 0;
+		color: #ffffff !important;
+		line-height: 1.2;
+		text-align: left;
+	}
+
+	.documentation-content h2 {
+		font-size: 2rem;
+		font-weight: 700;
+		margin-top: 3.5rem;
+		margin-bottom: 1.5rem;
+		color: #ffffff !important;
+		line-height: 1.3;
+		text-align: left;
+	}
+
+	.documentation-content h3 {
+		font-size: 1.5rem;
+		font-weight: 600;
+		margin-top: 2.5rem;
+		margin-bottom: 1rem;
+		color: #ffffff !important;
+		text-align: left;
+	}
+
+	.documentation-content h4 {
+		font-size: 1.25rem;
+		font-weight: 600;
+		margin-top: 2rem;
+		margin-bottom: 0.75rem;
+		color: #ffffff !important;
+		text-align: left;
+	}
+
+	.documentation-content p {
+		font-size: 1rem;
+		line-height: 1.75;
+		margin-bottom: 1.5rem;
+		color: rgba(255, 255, 255, 0.6);
+		text-align: justify;
+	}
+
+	.documentation-content ul {
+		margin-bottom: 1.5rem;
+		padding-left: 2rem;
+		list-style-type: disc;
+	}
+
+	.documentation-content ul li {
+		font-size: 1rem;
+		line-height: 1.75;
+		margin-bottom: 0.75rem;
+		color: rgba(255, 255, 255, 0.6);
+		text-align: justify;
+	}
+
+	/* Make labels (text in span.label-text) white but not bold */
+	.documentation-content .label-text {
+		color: #ffffff;
+		font-weight: normal;
+	}
+
+	.documentation-content ol {
+		margin-bottom: 1.5rem;
+		padding-left: 0;
+		counter-reset: item;
+	}
+
+	.documentation-content ol li {
+		display: block;
+		font-size: 1rem;
+		line-height: 1.75;
+		margin-bottom: 1rem;
+		padding-left: 2rem;
+		position: relative;
+		color: rgba(255, 255, 255, 0.6);
+		text-align: justify;
+	}
+
+	.documentation-content ol li::before {
+		content: counter(item) ".";
+		counter-increment: item;
+		position: absolute;
+		left: 0;
+		font-weight: 600;
+		color: #ffffff;
+	}
+
+	/* Ensure nested ul lists use disc bullets, not numbers */
+	.documentation-content ol li ul {
+		list-style-type: disc !important;
+		list-style-position: outside !important;
+		counter-reset: none !important;
+		margin-left: 1.5rem;
+		margin-top: 0.5rem;
+		padding-left: 1.5rem;
+	}
+
+	.documentation-content ol li ul li {
+		list-style-type: disc !important;
+		display: list-item !important;
+		padding-left: 0.5rem;
+	}
+
+	.documentation-content ol li ul li::before {
+		content: none !important;
+		counter-increment: none !important;
+	}
+
+	.documentation-content a {
+		color: #6C54F8;
+		text-decoration: underline;
+		transition: color 0.3s ease;
+	}
+
+	.documentation-content a:hover {
+		color: #8B7AFF;
+	}
+
+	.documentation-content p strong {
+		font-weight: 600;
+		text-decoration: underline;
+		color: #ffffff;
+	}
+
+	.documentation-content code {
+		background-color: rgba(255, 255, 255, 0.1);
+		padding: 0.2em 0.4em;
+		border-radius: 3px;
+		font-family: 'Courier New', monospace;
+		font-size: 0.9em;
+		color: #ffffff;
+	}
+
+	.documentation-content strong {
+		font-weight: 600;
+		color: #ffffff;
+	}
+
+	.documentation-content hr {
+		border: none;
+		border-top: 1px solid rgba(255, 255, 255, 0.1);
+		margin: 3rem 0;
+	}
+
+	.documentation-content .intro {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		line-height: 1.8;
+		margin-bottom: 3rem;
+		color: rgba(255, 255, 255, 0.6);
+		text-align: justify;
+	}
+
+	.documentation-content .section {
+		margin-bottom: 4rem;
+	}
+
+	.documentation-content .faq-item {
+		margin-bottom: 2rem;
+	}
+
+	.documentation-content .faq-item strong {
+		display: block;
+		margin-bottom: 0.5rem;
+		color: #ffffff;
+	}
+
+	/* Information boxes (blue boxes with 'i' icon) */
+	.documentation-content .info-box {
+		background-color: #1e3a5f;
+		border-left: 3px solid #3b82f6;
+		border-radius: 4px;
+		padding: 1rem 1.25rem;
+		margin: 1.5rem 0;
+		display: flex;
+		gap: 0.75rem;
+		align-items: flex-start;
+	}
+
+	.documentation-content .info-box::before {
+		content: 'i';
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 20px;
+		height: 20px;
+		background-color: #3b82f6;
+		color: #ffffff;
+		border-radius: 50%;
+		font-size: 0.875rem;
+		font-weight: 700;
+		font-style: normal;
+		flex-shrink: 0;
+		margin-top: 0.125rem;
+	}
+
+	.documentation-content .info-box p {
+		margin: 0;
+		color: rgba(255, 255, 255, 0.95);
+		font-size: 0.95rem;
+		line-height: 1.6;
+		text-align: justify;
+	}
+
+	.documentation-content .info-box a {
+		color: #60a5fa;
+		text-decoration: underline;
+	}
+
+	.documentation-content .info-box a:hover {
+		color: #93c5fd;
+	}
+
+
+
+	/* Responsive */
+	@media (max-width: 1024px) {
+		.documentation-sidebar {
+			width: 240px;
+			min-width: 240px;
+		}
+
+		.documentation-content {
+			max-width: calc(100% - 240px);
+			padding: 2rem 3rem;
+		}
+	}
+
+	@media (max-width: 768px) {
+		.documentation-wrapper {
+			flex-direction: column;
+		}
+
+		.documentation-sidebar {
+			width: 100%;
+			min-width: 100%;
+			height: auto;
+			position: relative;
+			max-height: 300px;
+		}
+
+		.documentation-content {
+			max-width: 100%;
+			padding: 2rem 1.5rem;
+		}
+	}
+</style>
+<div class="documentation-wrapper">
+	<aside class="documentation-sidebar">
+		<nav class="sidebar-nav">
+			<div class="sidebar-section-title">Getting Started</div>
+			<div class="sidebar-nav-item">
+				<a href="#getting-started" class="active">Introduction</a>
+			</div>
+			<div class="sidebar-nav-item">
+				<a href="#navigation">Navigation Guide</a>
+				<div class="sidebar-nav-subitem">
+					<a href="#navigation-bar">Navigation Bar</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#homepage-overview">Homepage Overview</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#using-dapp-directory">Using the Dapp Directory</a>
+				</div>
+			</div>
+			<div class="sidebar-nav-item">
+				<a href="#understanding-dapps">Understanding Dapps</a>
+				<div class="sidebar-nav-subitem">
+					<a href="#what-are-monad-dapps">What are Monad Dapps?</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#types-of-dapps">Types of Dapps Available</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#defi-dapps">DeFi Dapps</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#nft-platforms">NFT Platforms</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#gaming-dapps">Gaming Dapps</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#social-community">Social & Community</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#infrastructure-tools">Infrastructure & Developer Tools</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#how-to-use-dapp">How to Use a Dapp</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#safety-tips">Safety Tips</a>
+				</div>
+			</div>
+			<div class="sidebar-section-title">Resources</div>
+			<div class="sidebar-nav-item">
+				<a href="#resources">Monad Resources</a>
+				<div class="sidebar-nav-subitem">
+					<a href="#official-resources">Official Resources</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#developer-resources">Developer Resources</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#community-links">Community & Links</a>
+				</div>
+			</div>
+			<div class="sidebar-nav-item">
+				<a href="#contributing">Contributing</a>
+				<div class="sidebar-nav-subitem">
+					<a href="#list-your-project">List Your Project</a>
+				</div>
+				<div class="sidebar-nav-subitem">
+					<a href="#improving-documentation">Improving Documentation</a>
+				</div>
+			</div>
+		</nav>
+	</aside>
+	<section class="documentation-content">
+	<div class="section" id="getting-started">
+		<h2>Getting Started</h2>
+		<p>Welcome to Mondora, your gateway to decentralized applications (dapps) built on the Monad blockchain. This guide will help you navigate and use our website, explore Monad dapps, and discover valuable resources.</p>
+	</div>
+
+	<div class="section" id="navigation">
+		<h2>Navigation Guide</h2>
+		
+		<h3>Navigation Bar</h3>
+		<p>The top navigation bar provides quick access to key sections:</p>
+		<ul>
+			<li><span class="label-text">Home</span>: Return to the homepage</li>
+			<li><span class="label-text">Featured</span>: Jump to featured dapps and projects</li>
+			<li><span class="label-text">Explore</span>: Access the dapp directory</li>
+			<li><span class="label-text">Documentation</span>: View this documentation (current page)</li>
+		</ul>
+
+		<h3 id="homepage-overview">Homepage Overview</h3>
+		<p>The homepage is designed to help you discover and explore Monad dapps easily. It includes:</p>
+		<ul>
+			<li><span class="label-text">Featured Section</span>: Experience featured dapps in an interactive 3D format. Rotate and pan the globe to explore different regions, hover over dots to reveal dapp information, and click on dots to learn more about each featured project. The 3D globe provides an immersive way to discover popular dapps and ecosystem projects.</li>
+			<li><span class="label-text">Explore Section</span>: Browse the complete dapp directory with powerful search and filtering capabilities. Use the search bar to find specific dapps by name or keyword, or filter by categories such as DeFi, NFTs, Gaming, Social, Infrastructure, and more. Each category contains curated dapps that you can explore and interact with.</li>
+		</ul>
+
+		<h3 id="using-dapp-directory">Using the Dapp Directory</h3>
+		<p>The Explore section allows you to:</p>
+		<ol>
+			<li><span class="label-text">Search</span>: Use the search bar to find dapps by name or keyword</li>
+			<li><span class="label-text">Filter by Category</span>: Use the sidebar to filter by:
+				<ul style="list-style-type: disc; margin-left: 1.5rem;">
+					<li>DeFi (Decentralized Finance)</li>
+					<li>NFTs (Non-Fungible Tokens)</li>
+					<li>Gaming</li>
+					<li>Social</li>
+					<li>Infrastructure</li>
+					<li>Developer Tools</li>
+					<li>And more</li>
+				</ul>
+			</li>
+			<li><span class="label-text">Browse Cards</span>: Each dapp card displays:
+				<ul style="list-style-type: disc; margin-left: 1.5rem;">
+					<li>Name and logo</li>
+					<li>Brief description</li>
+					<li>Category tags</li>
+					<li>Links to the dapp</li>
+				</ul>
+			</li>
+		</ol>
+	</div>
+
+	<div class="section" id="understanding-dapps">
+		<h2>Understanding Monad Dapps</h2>
+		
+		<h3 id="what-are-monad-dapps">What are Monad Dapps?</h3>
+		<p>Monad dapps are decentralized applications built on the Monad blockchain, designed for:</p>
+		<ul>
+			<li><span class="label-text">Speed</span>: High throughput and low latency transactions</li>
+			<li><span class="label-text">Security</span>: Secure smart contracts and transactions</li>
+			<li><span class="label-text">Simplicity</span>: User-friendly interfaces and experiences</li>
+		</ul>
+
+		<h3 id="types-of-dapps">Types of Dapps Available</h3>
+		
+		<h4 id="defi-dapps">DeFi Dapps</h4>
+		<ul>
+			<li>Decentralized exchanges (DEXs)</li>
+			<li>Lending and borrowing platforms</li>
+			<li>Yield farming and staking</li>
+			<li>Asset management tools</li>
+		</ul>
+
+		<h4 id="nft-platforms">NFT Platforms</h4>
+		<ul>
+			<li>Marketplaces for buying and selling NFTs</li>
+			<li>NFT creation and minting tools</li>
+			<li>Collections and galleries</li>
+			<li>Gaming NFTs</li>
+		</ul>
+
+		<h4 id="gaming-dapps">Gaming Dapps</h4>
+		<ul>
+			<li>Blockchain-based games</li>
+			<li>Play-to-earn platforms</li>
+			<li>Virtual worlds and metaverses</li>
+			<li>Gaming marketplaces</li>
+		</ul>
+
+		<h4 id="social-community">Social & Community</h4>
+		<ul>
+			<li>Social networks on blockchain</li>
+			<li>Community governance platforms</li>
+			<li>Content creation and sharing</li>
+			<li>Decentralized social media</li>
+		</ul>
+
+		<h4 id="infrastructure-tools">Infrastructure & Developer Tools</h4>
+		<ul>
+			<li>Development frameworks</li>
+			<li>Testing and deployment tools</li>
+			<li>Analytics and monitoring</li>
+			<li>API services</li>
+		</ul>
+
+		<h3 id="how-to-use-dapp">How to Use a Dapp</h3>
+		<ol>
+			<li><span class="label-text">Find a Dapp</span>: Browse the directory or use search</li>
+			<li><span class="label-text">Click the Card</span>: Opens the dapp's page or website</li>
+			<li><span class="label-text">Connect Wallet</span>: Most dapps require a Web3 wallet (e.g., MetaMask, WalletConnect)</li>
+			<li><span class="label-text">Follow Instructions</span>: Each dapp has its own interface and workflow</li>
+			<li><span class="label-text">Start Using</span>: Interact with the dapp's features</li>
+		</ol>
+
+		<h3 id="safety-tips">Safety Tips</h3>
+		<ul>
+			<li><span class="label-text">Verify URLs</span>: Always ensure you're on the official dapp website</li>
+			<li><span class="label-text">Check Reviews</span>: Read user reviews and ratings</li>
+			<li><span class="label-text">Start Small</span>: Test with small amounts first</li>
+			<li><span class="label-text">Secure Your Wallet</span>: Use strong passwords and enable 2FA</li>
+			<li><span class="label-text">Research</span>: Understand what the dapp does before using it</li>
+		</ul>
+	</div>
+
+	<div class="section" id="resources">
+		<h2>Monad Resources</h2>
+		
+		<h3 id="official-resources">Official Resources</h3>
+		<ul>
+			<li><a href="https://monad.xyz" target="_blank" rel="noopener noreferrer">monad.xyz</a></li>
+			<li><a href="https://docs.monad.xyz/" target="_blank" rel="noopener noreferrer">docs.monad.xyz</a></li>
+			<li><a href="https://blog.monad.xyz/" target="_blank" rel="noopener noreferrer">blog.monad.xyz</a></li>
+			<li><a href="https://github.com/category-labs/monad-bft" target="_blank" rel="noopener noreferrer">github.com/category-labs/monad-bft</a></li>
+			<li><a href="https://github.com/category-labs/monad" target="_blank" rel="noopener noreferrer">github.com/category-labs/monad</a></li>
+		</ul>
+
+		<h3 id="developer-resources">Developer Resources</h3>
+		<ul>
+			<li><a href="https://github.com/monad-developers" target="_blank" rel="noopener noreferrer">github.com/monad-developers</a></li>
+			<li><a href="https://x.com/monad_dev" target="_blank" rel="noopener noreferrer">x.com/monad_dev</a></li>
+			<li><a href="https://discord.gg/monaddev" target="_blank" rel="noopener noreferrer">discord.gg/monaddev</a></li>
+			<li><a href="https://forum.monad.xyz" target="_blank" rel="noopener noreferrer">forum.monad.xyz</a></li>
+		</ul>
+
+		<h3 id="community-links">Community & Links</h3>
+		<ul>
+			<li><a href="https://monad.xyz" target="_blank" rel="noopener noreferrer">monad.xyz</a></li>
+			<li><a href="https://blog.monad.xyz/" target="_blank" rel="noopener noreferrer">blog.monad.xyz</a></li>
+			<li><a href="https://x.com/monad" target="_blank" rel="noopener noreferrer">x.com/monad</a></li>
+			<li><a href="https://x.com/monad_eco" target="_blank" rel="noopener noreferrer">x.com/monad_eco</a></li>
+			<li><a href="https://x.com/pipeline_xyz" target="_blank" rel="noopener noreferrer">x.com/pipeline_xyz</a></li>
+			<li><a href="https://t.me/monad_xyz" target="_blank" rel="noopener noreferrer">t.me/monad_xyz</a></li>
+			<li><a href="https://www.youtube.com/@MonadFoundation" target="_blank" rel="noopener noreferrer">youtube.com/@MonadFoundation</a></li>
+			<li><a href="https://news.monad.xyz" target="_blank" rel="noopener noreferrer">news.monad.xyz</a></li>
+			<li><a href="https://discord.gg/monad" target="_blank" rel="noopener noreferrer">discord.gg/monad</a></li>
+			<li><a href="https://reddit.com/r/Monad" target="_blank" rel="noopener noreferrer">reddit.com/r/Monad</a></li>
+		</ul>
+	</div>
+
+	<div class="section" id="contributing">
+		<h2>Contributing</h2>
+		
+		<h3 id="list-your-project">List Your Project</h3>
+		<p>Have a Monad dapp? Submit it to our directory:</p>
+		<ul>
+			<li><span class="label-text">Submit via Form</span>: <a href="https://tally.so/r/aQQkRX" target="_blank" rel="noopener noreferrer">List Your Project</a></li>
+			<li><span class="label-text">Requirements</span>:
+				<ul>
+					<li>Must be built on or compatible with Monad</li>
+					<li>Must be functional and accessible</li>
+					<li>Must provide accurate information</li>
+				</ul>
+			</li>
+			<li><span class="label-text">Review Process</span>: Submissions are reviewed before listing</li>
+		</ul>
+
+		<h3 id="improving-documentation">Improving Documentation</h3>
+		<p>Help us improve this documentation:</p>
+		<ul>
+			<li><span class="label-text">Report Errors</span>: <a href="https://github.com/Pjewels/Mondora/issues" target="_blank" rel="noopener noreferrer">Found a mistake? Let us know</a></li>
+			<li><span class="label-text">Suggest Improvements</span>: <a href="https://github.com/Pjewels/Mondora/issues" target="_blank" rel="noopener noreferrer">Share ideas for better content</a></li>
+		</ul>
+	</div>
+
+	</section>
+</div>
+<script>
+
+	// Smooth scroll for navigation links (main items and sub-items)
+	document.querySelectorAll('.sidebar-nav-item a, .sidebar-nav-subitem a').forEach(link => {
+		link.addEventListener('click', function(e) {
+			const href = this.getAttribute('href');
+			if (href.startsWith('#')) {
+				e.preventDefault();
+				const target = document.querySelector(href);
+				if (target) {
+					target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+					// Update active state
+					document.querySelectorAll('.sidebar-nav-item a, .sidebar-nav-subitem a').forEach(a => a.classList.remove('active'));
+					this.classList.add('active');
+				}
+			}
+		});
+	});
+
+	// Initialize scroll handlers for navbar and sidebar
+	const initScrollHandlers = () => {
+		// Hide navbar when scrolling (but show at top/hero section)
+		// Also control mountain visibility by revealing from bottom as you scroll up
+		const header = document.querySelector('header#header');
+		const heroSection = document.querySelector('section.hero');
+		
+		const handleNavbarScroll = () => {
+			const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+			const heroHeight = heroSection ? heroSection.offsetHeight : 0;
+			const viewportHeight = window.innerHeight;
+			
+			// Calculate reveal progress - start revealing when scrolling up towards hero section
+			// Start revealing 2 viewport heights before reaching the hero section
+			const revealStart = heroHeight - (viewportHeight * 2);
+			const revealEnd = heroHeight;
+			
+			// Calculate progress: 0 = fully hidden (at revealStart), 1 = fully visible (at revealEnd)
+			let revealProgress = 0;
+			if (scrollTop >= revealStart && scrollTop <= revealEnd) {
+				revealProgress = (scrollTop - revealStart) / (revealEnd - revealStart);
+			} else if (scrollTop < revealStart) {
+				revealProgress = 0; // Before reveal starts - fully hidden
+			} else {
+				revealProgress = 1; // Past hero section - fully visible
+			}
+			
+			// Create smooth gradient transition from bottom to top
+			// revealProgress: 0 = fully hidden (black), 1 = fully visible (transparent)
+			// We want a smooth fade transition over about 30% of the viewport height
+			const fadeHeight = 30; // Percentage of viewport for smooth transition
+			const gradientStart = Math.max(0, (1 - revealProgress) * 100 - fadeHeight);
+			const gradientEnd = Math.min(100, (1 - revealProgress) * 100);
+			
+			// Apply gradient mask via style tag for smooth blend
+			const style = document.createElement('style');
+			style.id = 'hero-overlay-clip';
+			style.textContent = `
+				section.hero::after {
+					background: linear-gradient(to bottom, 
+						transparent ${gradientStart}%, 
+						rgba(0, 0, 0, 0.3) ${gradientStart + (fadeHeight * 0.3)}%, 
+						rgba(0, 0, 0, 0.7) ${gradientStart + (fadeHeight * 0.7)}%, 
+						#000000 ${gradientEnd}%, 
+						#000000 100%) !important;
+				}
+			`;
+			const existingStyle = document.getElementById('hero-overlay-clip');
+			if (existingStyle) {
+				existingStyle.replaceWith(style);
+			} else {
+				document.head.appendChild(style);
+			}
+			
+			if (header) {
+				// Show navbar when at top (within hero section), hide when scrolled past
+				if (scrollTop < heroHeight - 50) {
+					// Near top/hero section - show navbar
+					header.classList.remove('hide-on-scroll-up');
+				} else {
+					// Past hero section - hide navbar to not interfere with documentation
+					header.classList.add('hide-on-scroll-up');
+				}
+			}
+		};
+
+		// Update active nav item on scroll (including headings)
+		const handleSidebarScroll = () => {
+			const sections = document.querySelectorAll('.section[id], h3[id], h4[id]');
+			const navLinks = document.querySelectorAll('.sidebar-nav-item a, .sidebar-nav-subitem a');
+			
+			const scrollPosition = window.pageYOffset || window.scrollY;
+			const viewportHeight = window.innerHeight;
+			const offset = viewportHeight * 0.3; // Highlight when section is 30% from top of viewport
+			
+			let current = '';
+			let currentTop = Infinity;
+			
+			// Find the section that's currently most visible in the viewport
+			sections.forEach(section => {
+				const rect = section.getBoundingClientRect();
+				const sectionTop = rect.top + scrollPosition;
+				const sectionBottom = sectionTop + rect.height;
+				
+				// Check if section is in viewport with some offset
+				if (rect.top <= offset && rect.bottom >= 0) {
+					// Section is visible, check if it's closer to the top than current
+					if (rect.top < currentTop) {
+						currentTop = rect.top;
+						current = section.getAttribute('id');
+					}
+				}
+			});
+
+			// If no section found in viewport, find the last one that was passed
+			if (!current) {
+				sections.forEach(section => {
+					const sectionTop = section.offsetTop;
+					if (scrollPosition >= sectionTop - 100) {
+						current = section.getAttribute('id');
+					}
+				});
+			}
+
+			navLinks.forEach(link => {
+				link.classList.remove('active');
+				if (link.getAttribute('href') === `#${current}`) {
+					link.classList.add('active');
+				}
+			});
+		};
+
+		// Combined scroll handler
+		const handleScroll = () => {
+			handleNavbarScroll();
+			handleSidebarScroll();
+		};
+
+		// Remove existing listeners and add new ones
+		window.removeEventListener('scroll', handleScroll);
+		window.addEventListener('scroll', handleScroll, { passive: true });
+		
+		// Initial call to set correct state based on current scroll position
+		handleScroll();
+	};
+
+	// Initialize on load
+	if (document.readyState === 'loading') {
+		document.addEventListener('DOMContentLoaded', initScrollHandlers);
+	} else {
+		initScrollHandlers();
+	}
+
+	// Re-initialize on Astro page transitions
+	document.addEventListener('astro:page-load', () => {
+		// Small delay to ensure DOM is ready
+		setTimeout(initScrollHandlers, 100);
+	});
+</script>
+</main>
+<footer data-astro-transition-persist="footer" id="footer" data-theme="light" data-astro-cid-rhv6ztfp>
+	<div class="grid footer-container" data-astro-cid-rhv6ztfp>
+		<div class="menu-left dk:col-start-3 dk:col-end-10 ml:col-start-3 ml:col-end-9 lg:col-start-4 lg:col-end-10" data-astro-cid-rhv6ztfp>
+			<ul class="menu-links" data-astro-cid-rhv6ztfp>
+				<li data-astro-cid-rhv6ztfp><a href="/" class="fs-cta-s uppercase" data-astro-cid-rhv6ztfp="true">Home</a></li>
+				<li data-astro-cid-rhv6ztfp><a href="/documentation/" class="fs-cta-s uppercase" data-astro-cid-rhv6ztfp="true">Documentation</a></li>
+			</ul>
+		</div>
+		<div class="line dk:col-start-3 dk:col-end-24 ml:col-start-3 ml:col-end-24 lg:col-start-4 lg:col-end-21" data-astro-cid-rhv6ztfp></div>
+		<div class="legal-info-container dk:col-start-3 dk:col-end-10 ml:col-start-3 ml:col-end-9 lg:col-start-4 lg:col-end-10" data-astro-cid-rhv6ztfp>
+			<div class="copyright-info dk:col-start-3 dk:col-end-24 ml:col-start-10 ml:col-end-24 lg:col-start-11 lg:col-end-21" data-astro-cid-rhv6ztfp>
+				<p class="fs-body-s" data-astro-cid-rhv6ztfp>© 2024 | Mondora - All rights reserved</p>
+			</div>
+		</div>
+	</div>
+</footer>
+<style>
+	body {
+		opacity: 0;
+		transition: opacity 0.4s linear;
+	}
+
+	body.loaded {
+		opacity: 1;
+	}
+</style> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.gcBYtLSu.js"></script>
+<script>
+	// Ensure only Documentation link is active on documentation page
+	const setActiveLink = () => {
+		// Only set Documentation as active if we're actually on the documentation page
+		const isDocumentationPage = window.location.pathname === '/documentation' || window.location.pathname.startsWith('/documentation/');
+		
+		if (isDocumentationPage) {
+			const navLinks = document.querySelectorAll('.nav-link');
+			navLinks.forEach(link => {
+				link.classList.remove('active');
+			});
+			const docLink = document.querySelector('a[href="/documentation"]');
+			if (docLink) {
+				docLink.classList.add('active');
+			}
+		}
+	};
+	
+	// Call on page load
+	setActiveLink();
+	document.addEventListener('astro:page-load', setActiveLink);
+</script>
+   <style>
+	body {
+		opacity: 0;
+		transition: opacity 0.4s linear;
+	}
+
+	body.loaded {
+		opacity: 1;
+	}
+</style> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.gcBYtLSu.js"></script>
+<script>
+	// Ensure only Documentation link is active on documentation page
+	const setActiveLink = () => {
+		// Only set Documentation as active if we're actually on the documentation page
+		const isDocumentationPage = window.location.pathname === '/documentation' || window.location.pathname.startsWith('/documentation/');
+		
+		if (isDocumentationPage) {
+			const navLinks = document.querySelectorAll('.nav-link');
+			navLinks.forEach(link => {
+				link.classList.remove('active');
+			});
+			const docLink = document.querySelector('a[href="/documentation"]');
+			if (docLink) {
+				docLink.classList.add('active');
+			}
+		}
+	};
+	
+	// Call on page load
+	setActiveLink();
+	document.addEventListener('astro:page-load', setActiveLink);
+</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7e81ed4b2ca4451288388f8540d7120a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
